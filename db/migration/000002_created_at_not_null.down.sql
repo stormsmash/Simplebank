@@ -1,0 +1,2 @@
+ALTER TABLE "accounts" ALTER COLUMN "created_at" DROP NOT NULL;
+ALTER TABLE "entries" ALTER COLUMN "created_at" DROP NOT NULL;
